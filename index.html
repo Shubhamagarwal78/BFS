@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#100b2d" />
+  <meta name="description" content="A playful Friendship Day surprise with memories, games, puzzles and a secret letter." />
+  <title>For My Favourite Human ✦ Friendship Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__orb"><span>♡</span></div>
+    <p>Packaging happy memories…</p>
+  </div>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <div class="ambient ambient--one" data-parallax="0.04"></div>
+  <div class="ambient ambient--two" data-parallax="-0.025"></div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand magnetic" href="#top" aria-label="Back to top">
+      <span class="brand__mark">∞</span>
+      <span>bestie<span class="accent-dot">.</span>day</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#compliments">Compliments</a>
+      <a href="#game">Mini game</a>
+      <a href="#letter">Secret letter</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button magnetic" id="soundToggle" type="button" aria-label="Turn sound on" aria-pressed="false">
+        <span class="sound-off">♪</span><span class="sound-on">♫</span>
+      </button>
+      <button class="pill-button pill-button--small magnetic" id="customizeButton" type="button">Personalize</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero__copy reveal">
+        <div class="eyebrow"><span class="eyebrow__dot"></span> Made with 100% friendship energy</div>
+        <h1 id="hero-title">
+          Hey, <span class="gradient-text friend-name">Your Bestie</span>.<br>
+          You make ordinary days <span class="scribble">legendary</span>.
+        </h1>
+        <p class="hero__lede">A tiny corner of the internet made for the person who knows all my stories, laughs at the worst jokes, and still chooses to stay.</p>
+        <div class="hero__actions">
+          <a class="pill-button magnetic" href="#compliments">Open your surprise <span aria-hidden="true">↓</span></a>
+          <button class="text-button" id="quickHug" type="button"><span>Send a virtual hug</span><span aria-hidden="true">⊹</span></button>
+        </div>
+        <div class="hero__meta">
+          <div class="mini-stat"><strong id="daysCounter">∞</strong><span>days of chaos</span></div>
+          <div class="mini-stat"><strong>1</strong><span>iconic friendship</span></div>
+          <div class="mini-stat"><strong>0</strong><span>boring moments</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual reveal reveal--delay" aria-label="Animated illustration of two best friends">
+        <div class="orbit orbit--outer"></div>
+        <div class="orbit orbit--inner"></div>
+        <span class="orbit-star orbit-star--one">✦</span>
+        <span class="orbit-star orbit-star--two">✿</span>
+        <span class="orbit-star orbit-star--three">★</span>
+        <div class="avatar avatar--you">
+          <span class="avatar__emoji">😎</span>
+          <small class="your-name">You</small>
+        </div>
+        <div class="avatar avatar--friend">
+          <span class="avatar__emoji">🤩</span>
+          <small class="friend-name">Your Bestie</small>
+        </div>
+        <button class="heart-core" id="heartCore" type="button" aria-label="Tap the friendship heart">
+          <span>♡</span><small>tap me</small>
+        </button>
+        <div class="chat-bubble chat-bubble--one">“One more photo!”</div>
+        <div class="chat-bubble chat-bubble--two">“I’m outside.”<br><small>still at home</small></div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span></span>scroll for the good stuff</div>
+    </section>
+
+    <section class="marquee-wrap" aria-label="Friendship qualities">
+      <div class="marquee">
+        <div class="marquee__track">
+          <span>UNLIMITED LAUGHS ✦</span><span>ZERO JUDGEMENT ✦</span><span>CORE MEMORIES ✦</span><span>EMERGENCY MEMES ✦</span><span>LOUD SUPPORT ✦</span>
+          <span>UNLIMITED LAUGHS ✦</span><span>ZERO JUDGEMENT ✦</span><span>CORE MEMORIES ✦</span><span>EMERGENCY MEMES ✦</span><span>LOUD SUPPORT ✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="reasons section-shell" id="compliments" aria-labelledby="reasons-title">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">01 / Tap for compliments</div><h2 id="reasons-title">Things I appreciate <span class="gradient-text">about you.</span></h2></div>
+        <p>Click every card. Yes, this is mandatory.</p>
+      </div>
+      <div class="reason-grid">
+        <button class="reason-card reveal" type="button" data-reveal-text="You make people feel seen — a rare superpower.">
+          <span class="reason-card__icon">☀</span><span class="reason-card__label">Your warm heart</span><span class="reason-card__hint">click to reveal</span>
+        </button>
+        <button class="reason-card reveal" type="button" data-reveal-text="Your laugh can rescue even the most questionable joke.">
+          <span class="reason-card__icon">◡̈</span><span class="reason-card__label">That contagious laugh</span><span class="reason-card__hint">click to reveal</span>
+        </button>
+        <button class="reason-card reveal" type="button" data-reveal-text="You tell the truth, then stay to help fix the mess.">
+          <span class="reason-card__icon">✦</span><span class="reason-card__label">Your honest advice</span><span class="reason-card__hint">click to reveal</span>
+        </button>
+        <button class="reason-card reveal" type="button" data-reveal-text="With you, even doing absolutely nothing becomes a memory.">
+          <span class="reason-card__icon">∞</span><span class="reason-card__label">Your chaotic energy</span><span class="reason-card__hint">click to reveal</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="game-section" id="game" aria-labelledby="game-title">
+      <div class="game-section__glow"></div>
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div><div class="section-kicker">02 / Bestie brain test</div><h2 id="game-title">Match the <span class="gradient-text">good vibes.</span></h2></div>
+          <p>Find all six pairs to earn the first half of your secret code.</p>
+        </div>
+
+        <div class="game-layout">
+          <div class="game-panel reveal">
+            <div class="game-toolbar">
+              <div><span>Moves</span><strong id="moveCount">0</strong></div>
+              <div><span>Pairs</span><strong><b id="pairCount">0</b>/6</strong></div>
+              <button class="text-button" id="resetGame" type="button">Reset ↻</button>
+            </div>
+            <div class="memory-game" id="memoryGame" aria-label="Memory matching game"></div>
+          </div>
+
+          <aside class="quest-card reveal reveal--delay">
+            <span class="quest-card__badge">FRIENDSHIP QUEST</span>
+            <h3>Unlock the secret letter</h3>
+            <div class="quest-step is-active" id="gameQuestStep">
+              <span>1</span><div><strong>Win the memory game</strong><small id="gameQuestStatus">Waiting for a champion…</small></div>
+            </div>
+            <div class="quest-line"></div>
+            <div class="quest-step" id="puzzleQuestStep">
+              <span>2</span><div><strong>Solve the word scramble</strong><small id="puzzleQuestStatus">Locked until game is won</small></div>
+            </div>
+            <div class="code-display" aria-live="polite"><span>Secret code</span><strong id="secretCode">•••••••</strong></div>
+          </aside>
+        </div>
+
+        <div class="puzzle-panel is-locked reveal" id="puzzlePanel">
+          <div class="puzzle-panel__copy">
+            <span class="puzzle-label">ROUND TWO</span>
+            <h3>Unscramble the friendship word</h3>
+            <p>Hint: it’s what you are, but with extra sparkle.</p>
+          </div>
+          <div class="scramble" id="scrambleLetters" aria-label="Scrambled letters"></div>
+          <form class="puzzle-form" id="puzzleForm">
+            <label class="sr-only" for="puzzleAnswer">Your answer</label>
+            <input id="puzzleAnswer" autocomplete="off" placeholder="Type your answer" disabled />
+            <button class="pill-button magnetic" type="submit" disabled>Check answer</button>
+          </form>
+          <p class="puzzle-feedback" id="puzzleFeedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section-shell" id="letter" aria-labelledby="letter-title">
+      <div class="section-heading reveal">
+        <div><div class="section-kicker">03 / Classified feelings</div><h2 id="letter-title">One last thing, <span class="friend-name gradient-text">Your Bestie</span>.</h2></div>
+      </div>
+
+      <div class="letter-lock reveal" id="letterLock">
+        <div class="lock-icon"><span>♡</span><i></i></div>
+        <div>
+          <span class="lock-status" id="lockStatus">LOCKED — COMPLETE THE QUEST</span>
+          <h3>A note from your favourite troublemaker</h3>
+          <p>Some feelings deserve a dramatic reveal.</p>
+        </div>
+        <button class="pill-button magnetic" id="openLetter" type="button" disabled>Open letter</button>
+      </div>
+
+      <article class="letter" id="friendshipLetter" aria-hidden="true">
+        <div class="letter__top"><span>TO: <b class="friend-name">Your Bestie</b></span><span>FROM: <b class="your-name">Your Name</b></span></div>
+        <p class="letter__dear">Dear <span class="friend-name">Your Bestie</span>,</p>
+        <p id="letterMessage"></p>
+        <p class="letter__signoff">Always on your team,<br><strong class="your-name">Your Name</strong> <span>♡</span></p>
+        <div class="letter__stamp">BEST<br>FRIENDS</div>
+      </article>
+
+      <div class="final-actions reveal">
+        <button class="mega-button magnetic" id="celebrateButton" type="button"><span>Celebrate us</span><i>✦</i></button>
+        <p>Warning: may cause excessive confetti.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__big">FRIENDS <span>FOREVER-ISH*</span></div>
+    <div class="footer__bottom section-shell"><p>*Forever, but with regular snack breaks.</p><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <dialog class="customizer" id="customizerDialog">
+    <form method="dialog" class="customizer__card" id="customizerForm">
+      <button class="customizer__close" value="cancel" aria-label="Close">×</button>
+      <span class="puzzle-label">MAKE IT YOURS</span>
+      <h2>Personalize the surprise</h2>
+      <p>Changes are saved in this browser automatically.</p>
+      <label>Friend’s name<input id="friendNameInput" maxlength="24" placeholder="e.g. Aanya" /></label>
+      <label>Your name<input id="yourNameInput" maxlength="24" placeholder="e.g. Rohan" /></label>
+      <label>Your special message<textarea id="messageInput" rows="6" maxlength="650" placeholder="Write a personal note…"></textarea></label>
+      <div class="customizer__actions">
+        <button class="text-button" id="resetPersonalization" type="button">Reset</button>
+        <button class="pill-button" id="savePersonalization" value="default" type="submit">Save magic ✦</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- <dialog class="privacy-dialog" id="privacyDialog">
+    <form method="dialog" class="privacy-dialog__card" id="privacyForm">
+      <span class="puzzle-label">BEFORE THE SURPRISE</span>
+      <h2>Share your visit?</h2>
+      <p>This page can email the sender your visit time, IP-based city, device details, referrer, time spent here, and anything you save in <strong>Personalize the surprise</strong>.</p>
+      <label class="privacy-option">
+        <input type="checkbox" id="preciseLocationConsent" />
+        <span><strong>Also share precise location</strong><small>Your browser will separately ask for permission to share latitude and longitude.</small></span>
+      </label>
+      <p class="privacy-dialog__fineprint">You can continue without sharing. Camera, microphone, contacts, files, and passwords are never accessed.</p>
+      <div class="privacy-dialog__actions">
+        <button class="text-button" id="declineTracking" value="cancel" type="button">Continue privately</button>
+        <button class="pill-button" id="acceptTracking" value="default" type="submit">Share &amp; open surprise ✦</button>
+      </div>
+    </form>
+  </dialog> -->
+
+  <div class="reason-modal" id="reasonModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Friendship compliment">
+    <button class="reason-modal__close" id="closeReasonModal" type="button" aria-label="Close">×</button>
+    <span>Just so you know…</span>
+    <p id="reasonModalText"></p>
+    <div aria-hidden="true">♡</div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
